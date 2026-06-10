@@ -1,0 +1,434 @@
+_id,genename,label,frac_tools_damaging,n_tools_scoring,clinvar_sig
+chr10:g.255848G>A,ZMYND11,benign,0.33,6,benign
+chr10:g.294895C>G,ZMYND11,benign,0.33,6,benign
+chr16:g.70530270C>T,COG4,pathogenic,0.33,6,pathogenic; pathogenic; pathogenic; pathogenic
+chr3:g.49094987C>T,QRICH1,benign,0.33,6,benign
+chrX:g.17746394G>A,NHS,benign,0.33,6,benign; benign
+chr11:g.108382528A>C,EXPH5,benign,0.33,6,benign; benign
+chr2:g.242179509C>T,HDLBP,benign,0.33,6,benign; benign
+chr8:g.110592151A>G,SYBU,benign,0.33,6,benign
+chr19:g.13409769C>T,CACNA1A,benign,0.33,6,benign; benign; benign/likely benign; benign
+chrX:g.14868681C>T,FANCB,benign,0.33,6,benign; benign; benign
+chr19:g.13397560C>T,CACNA1A,benign,0.33,6,benign; benign; benign; benign; likely benign
+chr2:g.216285470C>T,FN1,benign,0.43,7,benign/likely benign
+chr5:g.147449923G>C,SPINK5,benign,0.43,7,benign; benign; benign
+chr8:g.22865224G>A,RHOBTB2,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr3:g.121980544C>T,CASR,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr14:g.105834449G>A,PACS2,pathogenic,0.43,7,likely pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr12:g.58112155C>T,OS9,benign,0.43,7,benign
+chr12:g.101988865A>T,MYBPC1,benign,0.43,7,benign; likely benign
+chr10:g.34558715C>T,PARD3,benign,0.43,7,benign
+chr4:g.111542507T>G,PITX2,benign,0.43,7,benign; uncertain significance; likely benign; benign; benign; benign; benign; likely benign
+chr4:g.167656076A>T,SPOCK3,benign,0.43,7,benign
+chrX:g.39933973G>A,BCOR,benign,0.43,7,benign; benign; likely benign; benign
+chr2:g.152477530C>T,NEB,benign,0.43,7,benign; benign
+chr19:g.55481394C>T,NLRP2,benign,0.43,7,benign; benign
+chr10:g.73588640C>A,PSAP,benign,0.43,7,benign; benign; benign; benign; benign; likely benign; benign
+chr12:g.2797785G>A,CACNA1C,benign,0.43,7,likely benign; benign
+chr3:g.4508742C>T,SUMF1,benign,0.43,7,benign; benign; benign
+chr6:g.135715970T>G,AHI1,benign,0.43,7,benign; likely benign; benign; benign
+chr9:g.140057099A>T,GRIN1,pathogenic,0.43,7,pathogenic; pathogenic
+chr2:g.178097166T>G,NFE2L2,benign,0.43,7,benign
+chr10:g.61840324C>T,ANK3,benign,0.43,7,benign; likely benign; benign
+chrX:g.69176943C>T,EDA,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr10:g.112724120A>G,SHOC2,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr2:g.29006800A>C,PPP1CB,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr22:g.38541632C>T,PLA2G6,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic; likely pathogenic
+chr7:g.2984163C>T,CARD11,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr13:g.52524488T>C,ATP7B,benign,0.43,7,benign; benign; benign; benign
+chr17:g.73729660G>A,ITGB4,benign,0.43,7,benign; benign
+chr5:g.149772954T>A,TCOF1,benign,0.43,7,benign; benign; likely benign
+chr3:g.10076481A>G,FANCD2,pathogenic,0.43,7,pathogenic; pathogenic
+chr2:g.152417135C>T,NEB,benign,0.43,7,benign; benign; likely benign; benign
+chrX:g.31676257A>G,DMD,benign,0.43,7,benign; likely benign
+chr2:g.160289579G>A,BAZ2B,benign,0.43,7,benign; benign
+chr9:g.312104G>A,DOCK8,benign,0.43,7,benign; benign; benign; benign
+chr17:g.56438301G>A,RNF43,benign,0.43,7,benign; benign; benign
+chr1:g.6536052G>A,PLEKHG5,benign,0.43,7,benign/likely benign; likely benign; likely benign; likely benign; likely benign; benign
+chr2:g.179640716A>T,TTN,benign,0.43,7,likely benign; benign; benign; benign; benign; benign; benign; benign; benign
+chr15:g.62277152G>A,VPS13C,benign,0.43,7,benign; benign
+chr12:g.45741847G>A,ANO6,benign,0.43,7,benign; benign
+chrX:g.46360125C>T,ZNF674,benign,0.43,7,benign; benign; benign
+chr6:g.136582497G>T,BCLAF1,benign,0.43,7,benign; benign
+chr8:g.144999224C>T,PLEC,benign,0.43,7,benign; benign/likely benign; likely benign; likely benign
+chr10:g.81930615C>T,ANXA11,pathogenic,0.43,7,pathogenic; pathogenic/likely pathogenic; likely pathogenic; pathogenic
+chr12:g.49579163T>C,TUBA1A,pathogenic,0.43,7,pathogenic; pathogenic
+chr10:g.75602244C>G,CAMK2G,pathogenic,0.43,7,pathogenic; likely pathogenic; pathogenic
+chr1:g.12052663T>C,MFN2,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr9:g.124064412G>A,GSN,benign,0.43,7,benign
+chr21:g.45753071C>G,CFAP410,pathogenic,0.43,7,pathogenic; likely pathogenic; likely pathogenic; pathogenic; pathogenic/likely pathogenic; pathogenic/likely pathogenic; pathogenic; pathogenic
+chrX:g.102004875T>C,BHLHB9,benign,0.43,7,benign
+chr5:g.112179153C>G,APC,benign,0.43,7,benign/likely benign; benign; benign; benign; benign; benign
+chr11:g.58920606C>G,FAM111A,benign,0.43,7,benign
+chr19:g.3653547T>C,PIP5K1C,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr10:g.81930609C>A,ANXA11,pathogenic,0.43,7,pathogenic/likely pathogenic; pathogenic; pathogenic
+chr16:g.7568191C>T,RBFOX1,benign,0.43,7,benign
+chr6:g.2953394C>T,SERPINB6,benign,0.43,7,benign; benign; benign
+chr19:g.41116455C>G,LTBP4,benign,0.43,7,benign; benign; benign; benign
+chr2:g.200173527C>T,SATB2,pathogenic,0.43,7,pathogenic; pathogenic
+chr2:g.29006800A>T,PPP1CB,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr3:g.93624643T>C,PROS1,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr3:g.114057857C>T,ZBTB20,pathogenic,0.43,7,pathogenic; pathogenic
+chr1:g.64114301T>C,PGM1,benign,0.43,7,benign; benign; benign; benign
+chr16:g.75267766T>C,BCAR1,benign,0.43,7,benign
+chr15:g.62254589T>G,VPS13C,benign,0.43,7,benign; benign
+chr10:g.13693960T>A,FRMD4A,benign,0.43,7,benign; benign
+chr6:g.7231796G>A,RREB1,benign,0.43,7,benign; benign
+chr9:g.79954463A>G,VPS13A,benign,0.43,7,benign; benign
+chrX:g.109937543C>T,CHRDL1,benign,0.43,7,benign; benign
+chr12:g.110224603C>T,TRPV4,benign,0.43,7,benign/likely benign; benign; benign; benign; benign; benign; benign/likely benign; likely benign; likely benign; likely benign; likely benign
+chr17:g.40477064C>G,STAT3,benign,0.43,7,benign; benign; benign; benign
+chrX:g.7268296C>G,STS,benign,0.43,7,benign/likely benign; benign
+chr8:g.32611970G>T,NRG1,benign,0.43,7,benign; likely benign
+chr9:g.98241320C>T,PTCH1,benign,0.43,7,benign; benign; likely benign; likely benign; likely benign
+chr2:g.152550877T>C,NEB,benign,0.43,7,benign; benign/likely benign; benign
+chr12:g.2797748C>T,CACNA1C,benign,0.43,7,benign
+chr1:g.210637989G>A,HHAT,benign,0.43,7,benign; likely benign; benign
+chrX:g.21985430G>A,SMS,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr5:g.179045245G>A,HNRNPH1,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic
+chr10:g.97386497G>T,ALDH18A1,benign,0.43,7,benign; benign; benign; benign; benign; benign
+chr12:g.81661822C>T,PPFIA2,benign,0.43,7,benign
+chr12:g.2797745C>G,CACNA1C,benign,0.43,7,benign
+chr1:g.6537598G>T,PLEKHG5,benign,0.43,7,likely benign; benign/likely benign; benign/likely benign; likely benign; likely benign; benign
+chr10:g.88478529G>A,LDB3,benign,0.43,7,benign; benign; benign; benign; benign
+chr22:g.36661354C>T,APOL1,benign,0.43,7,benign; benign
+chr12:g.102064113C>T,MYBPC1,benign,0.43,7,benign
+chr18:g.56056335G>A,NEDD4L,benign,0.43,7,benign
+chrX:g.39934411C>T,BCOR,benign,0.43,7,benign; benign
+chr5:g.149756031C>T,TCOF1,benign,0.43,7,likely benign; benign; benign; benign; likely benign
+chr9:g.286593C>A,DOCK8,benign,0.43,7,benign; benign; benign; benign
+chr16:g.69727480A>G,NFAT5,benign,0.43,7,benign; benign; likely benign
+chr14:g.94845902C>T,SERPINA1,benign,0.43,7,benign
+chr3:g.130698145G>C,ATP2C1,benign,0.43,7,benign; benign; benign
+chr7:g.73466295G>A,ELN,benign,0.43,7,benign; benign; benign
+chr21:g.27394195T>A,APP,benign,0.43,7,benign; benign; benign
+chr14:g.68352648T>G,RAD51B,benign,0.43,7,benign; benign; benign
+chr8:g.145009036C>T,PLEC,benign,0.43,7,benign; benign; benign; benign; benign
+chrX:g.47308268A>G,ZNF41,benign,0.43,7,benign; benign
+chr12:g.2694651C>T,CACNA1C,benign,0.43,7,likely benign; benign; benign; benign; benign/likely benign; likely benign; benign
+chrX:g.32380996C>T,DMD,benign,0.43,7,benign; benign; benign; benign; benign; benign
+chr10:g.31810674T>C,ZEB1,benign,0.43,7,benign; likely benign; benign
+chr8:g.144993931C>G,PLEC,benign,0.43,7,benign; benign; benign
+chr8:g.144998444C>T,PLEC,benign,0.43,7,benign; benign; benign
+chrX:g.110980084C>T,ALG13,benign,0.43,7,benign; benign; benign; benign
+chr5:g.150436503G>C,TNIP1,benign,0.43,7,benign
+chr2:g.1926724C>T,MYT1L,benign,0.43,7,benign; benign
+chr3:g.49568275G>A,DAG1,benign,0.43,7,benign; benign; benign/likely benign; benign; likely benign
+chrX:g.31525480C>T,DMD,benign,0.43,7,benign; likely benign; benign; benign; likely benign; benign
+chr20:g.18523002C>G,SEC23B,benign,0.43,7,benign; benign; benign; benign; benign
+chr1:g.100356848C>G,AGL,benign,0.43,7,benign; benign; benign
+chr20:g.18513372C>T,SEC23B,benign,0.43,7,benign; benign; benign; benign
+chr10:g.97101142T>C,SORBS1,benign,0.43,7,benign
+chr3:g.71015168C>T,FOXP1,benign,0.43,7,likely benign; benign; benign; likely benign
+chr9:g.98209631G>A,PTCH1,benign,0.43,7,benign/likely benign; likely benign; benign; benign; likely benign
+chr2:g.200193603C>T,SATB2,pathogenic,0.43,7,pathogenic; pathogenic
+chr1:g.196398806A>T,KCNT2,pathogenic,0.43,7,pathogenic; pathogenic
+chr11:g.57569638C>T,CTNND1,benign,0.43,7,benign
+chr2:g.1488616A>C,TPO,benign,0.43,7,benign/likely benign; benign/likely benign
+chr3:g.154801978A>G,MME,benign,0.43,7,benign; benign
+chr8:g.72184072C>T,EYA1,benign,0.43,7,benign; benign; likely benign; likely benign
+chr3:g.18428091C>G,SATB1,pathogenic,0.43,7,pathogenic; pathogenic
+chr5:g.76714063G>A,AC022414.1,benign,0.43,7,benign; benign
+chr10:g.88439888C>T,LDB3,benign,0.43,7,benign/likely benign; benign; benign
+chr14:g.94845900A>T,SERPINA1,benign,0.43,7,benign
+chr10:g.55955614A>C,PCDH15,benign,0.43,7,benign
+chr14:g.95592936G>C,DICER1,benign,0.43,7,benign; benign/likely benign; benign/likely benign; benign
+chrX:g.18638082A>C,CDKL5,benign,0.43,7,benign; benign; benign; benign; benign; benign
+chr10:g.115392919T>A,NRAP,benign,0.43,7,benign; benign
+chr2:g.179650675G>A,TTN,benign,0.43,7,benign/likely benign; benign; benign; benign/likely benign; benign/likely benign; benign; likely benign; benign; benign; benign
+chr2:g.71755439G>A,DYSF,benign,0.43,7,benign/likely benign; benign; benign; likely benign
+chr16:g.19548116G>A,CCP110,benign,0.43,7,benign; benign
+chr1:g.100368269G>A,AGL,benign,0.43,7,benign; benign; benign
+chr5:g.149755839T>G,TCOF1,benign,0.43,7,benign; benign; benign
+chr8:g.145007069C>A,PLEC,benign,0.43,7,benign; benign
+chr19:g.54327313C>A,NLRP12,benign,0.43,7,benign; benign; benign; benign
+chr9:g.71840972C>T,AL358113.1,benign,0.43,7,benign; benign; benign
+chr12:g.971291C>T,WNK1,benign,0.43,7,benign; benign; benign; benign; benign
+chr20:g.45221055C>G,SLC13A3,benign,0.43,7,benign; benign
+chr10:g.55782665A>G,PCDH15,benign,0.43,7,benign
+chr2:g.238289669C>A,COL6A3,benign,0.43,7,benign/likely benign; benign/likely benign; benign; benign
+chr15:g.57554344T>G,TCF12,benign,0.43,7,benign/likely benign
+chr9:g.98209585G>A,PTCH1,benign,0.43,7,benign; benign; likely benign
+chr4:g.170398454T>C,NEK1,benign,0.43,7,benign; benign; benign
+chr10:g.27508709C>T,ACBD5,benign,0.43,7,benign; benign
+chr9:g.130941377T>C,CIZ1,benign,0.43,7,benign; benign
+chr2:g.50847195G>A,NRXN1,benign,0.43,7,benign/likely benign; benign/likely benign; benign/likely benign; likely benign; benign
+chr7:g.73459575G>T,ELN,benign,0.43,7,benign; benign; benign
+chr8:g.144998620C>T,PLEC,benign,0.43,7,benign; benign; benign; likely benign
+chr18:g.52937106G>T,TCF4,benign,0.43,7,benign
+chr7:g.73477524G>A,ELN,benign,0.43,7,benign; likely benign; benign/likely benign; benign/likely benign
+chr5:g.140362125C>G,PCDHA1,benign,0.43,7,benign/likely benign; benign
+chr5:g.149756088C>T,TCOF1,benign,0.43,7,benign; benign; benign
+chr2:g.152500449C>G,NEB,benign,0.43,7,benign; benign; benign; benign
+chr1:g.100964774G>A,CDC14A,benign,0.43,7,benign; benign
+chr7:g.148525904C>G,EZH2,benign,0.43,7,benign; benign; benign
+chr2:g.179634961C>A,TTN,benign,0.43,7,benign; benign; benign/likely benign; benign/likely benign; likely benign; benign/likely benign; benign/likely benign; benign; benign
+chr6:g.56373536C>T,DST,benign,0.43,7,benign; benign; benign; benign
+chrX:g.32235149G>A,DMD,benign,0.43,7,benign; benign; benign; benign; benign; likely benign; likely benign
+chr2:g.127808076G>A,BIN1,benign,0.43,7,benign; benign/likely benign; likely benign
+chr19:g.13616977G>A,CACNA1A,benign,0.43,7,benign; benign; benign
+chr11:g.71906438C>T,FOLR1,benign,0.43,7,benign; benign; benign/likely benign; benign; benign
+chrX:g.32404572T>C,DMD,benign,0.43,7,benign; benign; benign; benign/likely benign; benign; likely benign
+chr14:g.58924684T>A,KIAA0586,benign,0.43,7,benign; benign/likely benign
+chr1:g.210637927G>A,HHAT,benign,0.43,7,benign; benign
+chr20:g.45878118C>G,ZMYND8,benign,0.43,7,benign
+chr16:g.2131755C>T,TSC2,benign,0.43,7,benign/likely benign; likely benign; benign; benign/likely benign; benign; likely benign
+chr7:g.2646805C>G,IQCE,benign,0.43,7,benign; benign
+chr6:g.123868506C>T,TRDN,benign,0.43,7,benign/likely benign; benign; benign; benign; benign
+chr3:g.148459552G>T,AGTR1,benign,0.43,7,benign/likely benign; benign; benign
+chr16:g.2112989G>A,TSC2,benign,0.43,7,benign/likely benign; benign/likely benign; benign; benign/likely benign; benign/likely benign; benign
+chr6:g.24848372C>T,RIPOR2,benign,0.43,7,benign; benign
+chr3:g.189582089G>C,TP63,benign,0.43,7,benign
+chr14:g.68353893A>G,RAD51B,benign,0.43,7,likely benign; benign/likely benign; benign
+chr2:g.179650681G>A,TTN,benign,0.43,7,benign; likely benign; likely benign; benign; benign; benign; benign; benign; likely benign; likely benign
+chr6:g.133789804G>A,EYA4,benign,0.43,7,benign; benign/likely benign; benign; benign; benign; benign/likely benign
+chr5:g.149753894G>A,TCOF1,benign,0.43,7,benign; benign/likely benign; benign
+chr10:g.28149770G>T,ARMC4,benign,0.43,7,benign; benign; benign
+chr6:g.123851705G>A,TRDN,benign,0.43,7,benign/likely benign; benign; likely benign; benign; benign; benign
+chr17:g.44039753C>T,MAPT,benign,0.43,7,benign; likely benign; benign
+chr6:g.135768282C>T,AHI1,benign,0.43,7,benign; benign; benign; benign
+chr15:g.91326099C>T,BLM,benign,0.43,7,benign; benign; benign; benign; benign
+chr12:g.110221524C>T,TRPV4,benign,0.43,7,benign; benign; benign; benign; benign; benign; benign/likely benign; benign/likely benign; benign; benign; likely benign
+chrX:g.32383146A>T,DMD,benign,0.43,7,benign/likely benign; benign; likely benign; benign; benign/likely benign; benign; likely benign
+chr10:g.55591253G>T,PCDH15,benign,0.43,7,benign; benign/likely benign; likely benign; likely benign; likely benign
+chr19:g.50789940G>A,MYH14,benign,0.43,7,benign; benign; benign
+chr2:g.165947256C>T,SCN3A,benign,0.43,7,benign; benign; benign
+chr19:g.54304482G>A,NLRP12,benign,0.43,7,benign; benign; benign
+chr1:g.7887234C>T,PER3,benign,0.43,7,benign; benign
+chr15:g.91491962G>A,UNC45A,benign,0.43,7,benign; benign
+chr13:g.60737755C>T,DIAPH3,benign,0.43,7,benign; benign
+chr7:g.92763720G>A,SAMD9L,benign,0.43,7,benign; benign
+chr10:g.96818119G>C,CYP2C8,benign,0.43,7,benign; benign; benign
+chr7:g.881594A>C,SUN1,benign,0.43,7,benign; benign
+chr6:g.24843097A>C,RIPOR2,benign,0.43,7,benign; benign
+chr19:g.11233886C>T,LDLR,benign,0.43,7,benign; benign/likely benign; benign/likely benign; benign; benign
+chr18:g.52928743G>A,TCF4,benign,0.43,7,benign; likely benign; benign; likely benign; likely benign
+chr2:g.152499143C>T,NEB,benign,0.43,7,benign; benign; benign
+chr8:g.32617752G>A,NRG1,benign,0.43,7,benign
+chr9:g.124088886G>A,GSN,benign,0.43,7,benign; benign; likely benign; likely benign
+chr9:g.124091559C>T,GSN,benign,0.43,7,benign; benign/likely benign; likely benign
+chrX:g.153295841G>A,MECP2,benign,0.43,7,benign; benign; benign
+chrX:g.32381048G>A,DMD,benign,0.43,7,benign/likely benign; benign/likely benign; benign; benign; uncertain significance; likely benign; benign
+chr16:g.2131767C>T,TSC2,benign,0.43,7,benign
+chr1:g.236910983G>A,ACTN2,benign,0.43,7,benign; benign; benign; benign; benign; benign; likely benign
+chr12:g.50393489T>C,RACGAP1,pathogenic,0.43,7,pathogenic; pathogenic
+chr14:g.94844898A>C,SERPINA1,pathogenic,0.43,7,pathogenic; pathogenic
+chr4:g.113348736C>T,ALPK1,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr1:g.155208006T>C,GBA,pathogenic,0.43,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr22:g.51065361C>A,ARSA,benign,0.50,6,benign; benign; benign; benign
+chr19:g.18193060G>A,IL12RB1,benign,0.50,6,benign; benign
+chr22:g.51064067C>T,ARSA,pathogenic,0.50,6,pathogenic; pathogenic/likely pathogenic; pathogenic/likely pathogenic
+chr3:g.124377326T>G,KALRN,benign,0.50,6,benign
+chrX:g.17745057A>T,NHS,benign,0.50,6,benign; benign; benign; benign
+chrX:g.17743940C>T,NHS,benign,0.50,6,benign; benign; benign; benign
+chr19:g.13409472T>A,CACNA1A,benign,0.50,6,benign; benign; benign; benign
+chr11:g.108383560T>A,EXPH5,benign,0.50,6,benign; benign
+chrX:g.14862803T>C,FANCB,benign,0.50,6,benign; benign; benign
+chr1:g.92941657G>A,GFI1,benign,0.57,7,benign; benign; benign
+chr7:g.24738802A>T,GSDME,benign,0.57,7,benign; benign; benign
+chrX:g.153138131G>A,L1CAM,benign,0.57,7,benign; benign; benign; benign; likely benign; likely benign
+chr1:g.183532364T>A,NCF2,benign,0.57,7,benign; benign/likely benign; benign; benign/likely benign
+chr2:g.223158947C>G,PAX3,benign,0.57,7,benign; likely benign; benign; benign; benign; benign
+chr6:g.30893127G>A,VARS2,benign,0.57,7,benign; benign; benign
+chr16:g.88902643G>A,GALNS,benign,0.57,7,benign; benign; benign
+chr1:g.244218458A>G,ZBTB18,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr10:g.78850191T>C,KCNMA1,pathogenic,0.57,7,pathogenic; pathogenic
+chr11:g.32410674C>T,WT1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr3:g.100447603C>T,TFG,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr20:g.62073801G>C,KCNQ2,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr17:g.29541542A>G,NF1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr11:g.32413560C>T,WT1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr2:g.152404890C>T,NEB,benign,0.57,7,benign/likely benign; benign; benign
+chr2:g.234676905C>T,UGT1A8,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chrX:g.107418388T>A,COL4A6,benign,0.57,7,benign; benign
+chr5:g.149772959C>T,TCOF1,benign,0.57,7,benign; benign
+chr2:g.152499355T>C,NEB,benign,0.57,7,benign; benign; benign
+chr10:g.14976727G>C,DCLRE1C,benign,0.57,7,benign; benign; benign; benign; benign; benign
+chr7:g.878614G>C,SUN1,benign,0.57,7,benign; benign
+chr7:g.139715641G>A,TBXAS1,benign,0.57,7,benign; benign
+chr7:g.94897945C>T,PPP1R9A,benign,0.57,7,benign; benign
+chr10:g.61898838A>T,ANK3,benign,0.57,7,benign; benign
+chr2:g.152514514T>C,NEB,benign,0.57,7,benign; benign; benign
+chr2:g.206590676G>A,NRP2,benign,0.57,7,benign; benign
+chr10:g.28228926C>T,ARMC4,benign,0.57,7,benign; benign; benign
+chr2:g.152404218T>A,NEB,benign,0.57,7,benign; benign; benign
+chr10:g.81917501G>A,ANXA11,benign,0.57,7,benign; benign
+chr8:g.144998621G>A,PLEC,benign,0.57,7,benign; benign/likely benign; likely benign; benign
+chr4:g.88767260T>G,MEPE,benign,0.57,7,benign; benign
+chr16:g.2130243C>T,TSC2,benign,0.57,7,benign; benign/likely benign; benign/likely benign; benign/likely benign; likely benign; benign/likely benign; benign
+chr16:g.7568258C>A,RBFOX1,benign,0.57,7,benign; benign
+chr5:g.149772280C>G,TCOF1,benign,0.57,7,benign; benign; benign
+chr7:g.33397476G>A,BBS9,benign,0.57,7,benign; benign; benign; benign
+chr18:g.3457607C>T,TGIF1,benign,0.57,7,likely benign; likely benign; benign; benign/likely benign
+chr17:g.5462215T>A,NLRP1,benign,0.57,7,benign; benign
+chr2:g.152383521C>T,NEB,benign,0.57,7,benign; benign; benign
+chr20:g.34785935C>G,EPB41L1,benign,0.57,7,benign; benign
+chr2:g.168074706C>T,XIRP2,benign,0.57,7,benign; benign
+chr2:g.116572469G>A,DPP10,benign,0.57,7,benign
+chr6:g.133789728G>A,EYA4,benign,0.57,7,benign/likely benign; benign; benign; benign; benign; likely benign
+chr8:g.38282176C>T,FGFR1,benign,0.57,7,likely benign; likely benign; benign; benign
+chr2:g.152476028C>G,NEB,benign,0.57,7,benign; benign; benign; benign
+chr6:g.24556936C>G,KIAA0319,benign,0.57,7,benign; benign
+chr12:g.110240859C>A,TRPV4,benign,0.57,7,not provided; benign; benign; benign; benign; benign; benign; benign/likely benign; benign; benign; benign; benign
+chr9:g.124088860A>G,GSN,benign,0.57,7,benign; benign; likely benign
+chr19:g.11687195C>T,ACP5,benign,0.57,7,benign; benign; benign
+chr10:g.55782743A>G,PCDH15,benign,0.57,7,benign/likely benign; benign/likely benign; likely benign; likely benign
+chr9:g.119249734G>A,ASTN2,benign,0.57,7,benign; benign
+chr10:g.81926702G>A,ANXA11,benign,0.57,7,benign; benign
+chr10:g.71582188C>T,COL13A1,benign,0.57,7,benign; benign
+chr2:g.160994293C>T,ITGB6,benign,0.57,7,benign; benign
+chr13:g.60545158G>A,DIAPH3,benign,0.57,7,benign; benign
+chr21:g.36259324A>G,RUNX1,benign,0.57,7,benign; benign; benign; benign; benign; benign
+chr2:g.26686909G>A,OTOF,benign,0.57,7,benign; benign; benign/likely benign
+chr3:g.129195166G>T,IFT122,benign,0.57,7,likely benign; benign; benign
+chr13:g.60566644T>C,DIAPH3,benign,0.57,7,benign; benign
+chr10:g.73558952C>T,CDH23,benign,0.57,7,benign; benign; benign; benign; benign; benign
+chr4:g.2834080C>T,SH3BP2,benign,0.57,7,benign; benign; benign
+chr9:g.2191388G>A,SMARCA2,benign,0.57,7,benign/likely benign; benign; benign/likely benign; benign; benign
+chr13:g.60545182G>A,DIAPH3,benign,0.57,7,benign; benign
+chr9:g.124065224G>A,GSN,benign,0.57,7,benign; benign
+chr3:g.38645522G>T,SCN5A,benign,0.57,7,benign; benign/likely benign; likely benign; benign; benign; benign; benign; likely benign; benign; benign; likely benign; benign; benign; benign
+chr8:g.12947856C>A,DLC1,benign,0.57,7,benign; benign
+chr4:g.83748721G>A,SEC31A,benign,0.57,7,benign
+chr11:g.31816309C>A,PAX6,benign,0.57,7,benign
+chr3:g.130674973G>A,ATP2C1,benign,0.57,7,benign
+chr18:g.53018134C>T,TCF4,benign,0.57,7,benign
+chr3:g.189584543T>A,TP63,benign,0.57,7,benign
+chr10:g.88439895C>T,LDB3,benign,0.57,7,benign; benign; benign/likely benign; likely benign; likely benign; likely benign; benign; benign/likely benign
+chr10:g.81372166C>G,SFTPA1,benign,0.57,7,benign; benign; benign
+chr2:g.179666982C>A,TTN,benign,0.57,7,benign/likely benign; benign; benign; benign; likely benign; benign; benign; benign; benign/likely benign
+chr5:g.149755744G>C,TCOF1,benign,0.57,7,benign; benign; benign
+chr1:g.66081791C>T,LEPR,benign,0.57,7,benign; benign; benign; benign
+chr5:g.118872184C>T,HSD17B4,benign,0.57,7,benign; benign; benign; benign; benign; benign
+chr2:g.179650408G>A,TTN,benign,0.57,7,benign/likely benign; benign; benign; benign; benign; benign; benign; benign; likely benign
+chr14:g.58941425C>T,KIAA0586,benign,0.57,7,benign; benign/likely benign; benign
+chr8:g.145006992C>T,PLEC,benign,0.57,7,benign; benign; benign
+chr8:g.144992269G>A,PLEC,benign,0.57,7,benign; benign; benign
+chr2:g.179634421T>G,TTN,benign,0.57,7,benign; benign; benign; benign; benign
+chr9:g.98209594G>A,PTCH1,benign,0.57,7,benign; benign; benign; benign; benign; benign
+chr7:g.73474825G>C,ELN,benign,0.57,7,benign/likely benign; benign; benign; benign; benign
+chr7:g.107749668C>G,LAMB4,benign,0.57,7,benign; benign
+chr7:g.87564418C>T,ADAM22,benign,0.57,7,benign
+chr16:g.75269325C>A,BCAR1,benign,0.57,7,benign
+chr10:g.18828635T>G,CACNB2,benign,0.57,7,benign; benign; benign; benign
+chr12:g.2788878C>T,CACNA1C,benign,0.57,7,benign; benign; benign; benign; benign
+chr6:g.107070811C>T,RTN4IP1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr10:g.18828486C>G,CACNB2,benign,0.57,7,benign; benign; benign; benign; benign
+chr12:g.102045163C>G,MYBPC1,benign,0.57,7,benign; benign; benign; benign; benign
+chr16:g.67655480G>A,CTCF,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr16:g.89341329G>A,ANKRD11,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; pathogenic
+chr16:g.67654615C>T,CTCF,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr16:g.68862107G>A,CDH1,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic/likely pathogenic; pathogenic/likely pathogenic; pathogenic
+chr12:g.79842738T>C,SYT1,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic; likely pathogenic; pathogenic
+chr2:g.200193521C>T,SATB2,pathogenic,0.57,7,pathogenic; pathogenic
+chr7:g.116417457G>A,MET,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; pathogenic
+chr16:g.9934645G>A,GRIN2A,pathogenic,0.57,7,pathogenic; pathogenic
+chr16:g.2546835T>C,TBC1D24,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr18:g.56010281A>G,NEDD4L,benign,0.57,7,benign
+chr9:g.368128C>T,DOCK8,benign,0.57,7,benign; benign; benign; benign
+chrX:g.2856155C>T,ARSE,benign,0.57,7,benign; benign; benign; benign
+chr13:g.73347859G>A,DIS3,benign,0.57,7,benign; benign
+chr10:g.96818106T>A,CYP2C8,benign,0.57,7,benign; benign
+chr4:g.121739667T>A,PRDM5,benign,0.57,7,benign; benign; benign; benign
+chr3:g.71096114G>C,FOXP1,benign,0.57,7,benign; benign/likely benign; likely benign; likely benign
+chr1:g.242015709A>G,EXO1,benign,0.57,7,benign; benign
+chr2:g.152544903T>C,NEB,benign,0.57,7,benign; benign
+chr4:g.5731074C>T,EVC,benign,0.57,7,benign; benign; benign; benign
+chr7:g.33427727G>A,BBS9,benign,0.57,7,benign; benign/likely benign; benign
+chr20:g.3562866A>G,ATRN,benign,0.57,7,benign; benign
+chr22:g.17690428C>G,ADA2,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr1:g.92941710T>C,GFI1,pathogenic,0.57,7,pathogenic; pathogenic
+chr10:g.115393948C>T,NRAP,benign,0.57,7,benign; benign
+chr6:g.7231843G>A,RREB1,benign,0.57,7,benign; benign
+chr9:g.396836C>T,DOCK8,benign,0.57,7,benign; benign; benign; benign
+chr2:g.65237863G>A,SLC1A4,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr17:g.12917786A>G,ELAC2,pathogenic,0.57,7,pathogenic; pathogenic
+chr6:g.151726922C>T,RMND1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chrX:g.48896816C>T,TFE3,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr9:g.139313299G>A,PMPCA,pathogenic,0.57,7,pathogenic; pathogenic
+chr3:g.71008477A>C,FOXP1,benign,0.57,7,benign
+chr6:g.136590698C>T,BCLAF1,benign,0.57,7,benign; benign
+chr7:g.50737469G>C,GRB10,benign,0.57,7,benign; benign
+chr8:g.30565624G>A,GSR,benign,0.57,7,benign; benign
+chr3:g.48498706C>T,ATRIP,benign,0.57,7,benign; benign
+chr18:g.13885109G>A,MC2R,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr9:g.140130470C>T,SLC34A3,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chrX:g.69176937C>T,EDA,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr1:g.224377960A>G,DEGS1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr7:g.92762645G>T,SAMD9L,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic; pathogenic; pathogenic
+chr1:g.76226846A>G,ACADM,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic; likely pathogenic; pathogenic; pathogenic; pathogenic
+chr7:g.107866783C>T,NRCAM,pathogenic,0.57,7,pathogenic; pathogenic
+chr16:g.2112532C>T,TSC2,benign,0.57,7,likely benign; benign/likely benign; benign/likely benign; benign; likely benign; likely benign
+chr16:g.20352618C>A,UMOD,benign,0.57,7,benign; benign; benign; benign
+chr10:g.115410234T>C,NRAP,benign,0.57,7,benign; benign
+chr8:g.41582031G>T,ANK1,benign,0.57,7,benign; benign; likely benign; benign/likely benign
+chr14:g.58958923A>G,KIAA0586,benign,0.57,7,benign; benign
+chr10:g.64573323G>A,EGR2,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; uncertain significance
+chr1:g.244218466C>T,ZBTB18,pathogenic,0.57,7,pathogenic; pathogenic
+chr9:g.138671275G>A,KCNT1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr4:g.101947171C>T,PPP3CA,pathogenic,0.57,7,pathogenic; pathogenic
+chr1:g.243776983T>C,AKT3,pathogenic,0.57,7,pathogenic; pathogenic
+chr4:g.1801122C>T,FGFR3,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic/likely pathogenic
+chr10:g.88813137G>A,GLUD1,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic
+chr9:g.6256144C>G,IL33,benign,0.57,7,benign
+chr7:g.44664106C>T,OGDH,benign,0.57,7,benign; benign; benign
+chr17:g.73732141G>A,ITGB4,benign,0.57,7,benign; benign
+chr11:g.72005689T>A,CLPB,benign,0.57,7,benign; benign
+chr19:g.55512172A>T,NLRP2,benign,0.57,7,benign; benign
+chr3:g.52820981A>T,ITIH1,benign,0.57,7,benign; benign
+chr17:g.76121318G>A,TMC6,benign,0.57,7,benign; benign; benign
+chr1:g.24669457C>T,GRHL3,benign,0.57,7,benign; benign
+chr9:g.2191370G>C,SMARCA2,benign,0.57,7,benign; benign/likely benign; likely benign
+chr4:g.126372742G>A,FAT4,benign,0.57,7,benign; benign; benign; benign
+chr4:g.154625291C>T,TLR2,benign,0.57,7,benign
+chr22:g.36661649A>G,APOL1,benign,0.57,7,benign; benign
+chr19:g.49714065A>G,TRPM4,benign,0.57,7,benign/likely benign; benign; likely benign
+chr18:g.56056383G>A,NEDD4L,benign,0.57,7,benign; likely benign
+chr11:g.32413565C>T,WT1,pathogenic,0.57,7,pathogenic; likely pathogenic; pathogenic; pathogenic; pathogenic; likely pathogenic; pathogenic; pathogenic; likely pathogenic
+chr6:g.36336803G>A,ETV7,benign,0.57,7,benign
+chr8:g.38285606C>T,FGFR1,benign,0.57,7,benign
+chr4:g.153244137G>A,FBXW7,pathogenic,0.57,7,pathogenic; pathogenic
+chr16:g.56947189G>A,SLC12A3,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; pathogenic; pathogenic
+chr3:g.18393675C>T,SATB1,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic
+chr19:g.47259533C>A,FKRP,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; likely pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; likely pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr12:g.49579508C>T,TUBA1A,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; pathogenic; pathogenic
+chr16:g.57695619C>T,ADGRG1,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic
+chr12:g.112910772C>T,PTPN11,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr16:g.90002108G>A,AC092143.1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr14:g.99640752G>C,BCL11B,pathogenic,0.57,7,pathogenic; pathogenic/likely pathogenic; pathogenic
+chrX:g.153132856C>T,L1CAM,pathogenic,0.57,7,pathogenic; pathogenic
+chr22:g.37453460G>A,KCTD17,pathogenic,0.57,7,pathogenic; pathogenic
+chr4:g.103189073C>G,SLC39A8,pathogenic,0.57,7,pathogenic; pathogenic
+chr2:g.28999810C>G,PPP1CB,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; likely pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr2:g.173352507G>T,ITGA6,benign,0.57,7,benign; benign; benign
+chr7:g.107820780C>T,NRCAM,pathogenic,0.57,7,pathogenic; pathogenic
+chr2:g.178096366A>G,NFE2L2,benign,0.57,7,benign
+chr2:g.152382489T>G,NEB,pathogenic,0.57,7,pathogenic; pathogenic
+chr11:g.85347215G>T,TMEM126B,pathogenic,0.57,7,pathogenic/likely pathogenic; pathogenic; pathogenic/likely pathogenic; pathogenic
+chr14:g.99641850A>C,BCL11B,pathogenic,0.57,7,pathogenic; pathogenic
+chr2:g.191859910C>T,STAT1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr10:g.64573256C>A,EGR2,pathogenic,0.57,7,pathogenic; pathogenic
+chr14:g.58917432A>T,KIAA0586,benign,0.57,7,benign; likely benign
+chr10:g.292827C>G,ZMYND11,benign,0.57,7,benign
+chr5:g.36680556G>A,SLC1A3,benign,0.57,7,benign; benign/likely benign; benign
+chr11:g.22277031C>G,ANO5,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr3:g.71090581G>A,FOXP1,benign,0.57,7,benign
+chr19:g.46280838G>A,DMPK,benign,0.57,7,benign
+chr9:g.98241371A>G,PTCH1,benign,0.57,7,benign
+chr7:g.33397560C>T,BBS9,benign,0.57,7,benign/likely benign; benign; benign; benign/likely benign
+chr21:g.45752958C>T,CFAP410,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr1:g.155874261C>A,RIT1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic
+chr17:g.44101427C>T,MAPT,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic; pathogenic; pathogenic
+chr2:g.44021624C>G,DYNC2LI1,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr17:g.40491346G>A,STAT3,pathogenic,0.57,7,pathogenic; pathogenic; pathogenic
+chr19:g.47349360G>A,AP2S1,pathogenic,0.67,6,pathogenic; pathogenic; pathogenic
+chr21:g.44478972C>T,CBSL,pathogenic,0.67,6,pathogenic; pathogenic; pathogenic; pathogenic/likely pathogenic; pathogenic; likely pathogenic; pathogenic
+chr19:g.13414401T>C,CACNA1A,pathogenic,0.67,6,pathogenic; likely pathogenic; pathogenic
+chr10:g.100177421A>G,HPS1,pathogenic,0.67,6,likely pathogenic; pathogenic; pathogenic
+chr22:g.51063871G>A,ARSA,pathogenic,0.67,6,pathogenic; pathogenic/likely pathogenic
+chr3:g.124369782G>T,KALRN,benign,0.67,6,benign
+chr22:g.51065305G>A,ARSA,pathogenic,0.67,6,pathogenic; pathogenic
+chr19:g.6495747C>T,TUBB4A,pathogenic,0.67,6,pathogenic/likely pathogenic; pathogenic; pathogenic; likely pathogenic; likely pathogenic; pathogenic
+chrX:g.66943532C>T,AR,pathogenic,0.67,6,pathogenic; pathogenic; pathogenic; pathogenic
+chr15:g.40707653C>T,IVD,pathogenic,0.67,6,pathogenic; pathogenic; pathogenic; pathogenic
+chrX:g.66942818G>A,AR,pathogenic,0.67,6,pathogenic; pathogenic; pathogenic; pathogenic
